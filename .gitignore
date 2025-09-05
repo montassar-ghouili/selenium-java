@@ -1,11 +1,16 @@
-# Maven / Java
+# Maven
 target/
-*.class
 *.log
-.hs_err_pid*
-.recommenders/
+*.class
+
+# IDE
 .idea/
-.project
-.classpath
-.settings/
 *.iml
+*.ipr
+*.iws
+*.classpath
+*.project
+
+# OS
+.DS_Store
+Thumbs.db

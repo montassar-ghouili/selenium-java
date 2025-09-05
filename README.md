@@ -1,18 +1,19 @@
-# selenium-java
+# Selenium Java Demo
 
-Projet de démonstration Selenium + JUnit 5 (Java 17).
+## Objectifs
+- Démo tests UI Google
+- Page Object Model
+- CI avec GitHub Actions
 
-## Prérequis
-- Java 17 (Temurin/Zulu/etc.)
+## Pré-requis
+- Java 17
 - Maven 3.8+
-- Google Chrome installé (Selenium Manager gère le driver).
+- Chrome ou Firefox installé
 
-## Lancer localement
+## Commandes de base
 ```bash
-mvn -q test
-# Ou un test ciblé
-mvn -q -Dtest=GoogleTest test
+mvn test
 ```
 
-## CI GitHub Actions
-Un workflow minimal est fourni dans `.github/workflows/selenium.yml`.
+## Statut CI
+![CI Status](https://github.com/<user>/selenium-java/actions/workflows/selenium.yml/badge.svg)
