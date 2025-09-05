@@ -1,0 +1,11 @@
+# Maven / Java
+target/
+*.class
+*.log
+.hs_err_pid*
+.recommenders/
+.idea/
+.project
+.classpath
+.settings/
+*.iml
